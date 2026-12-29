@@ -1,10 +1,16 @@
 # atlas-047-sfizz-ui
 
-Official sfizz SFZ sample-instrument plugin frontend
+**Zone player** · Map SFZ instruments and velocity zones.
+
+![Atlas 047 Zone player CLAP editor with Velocity, Start, Tune and Decay controls](docs/screenshot.png)
+
+[More in Samplers and loops](https://github.com/offlineartisan/gedk-atlas#samplers-and-loops) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [sfztools/sfizz-ui](https://github.com/sfztools/sfizz-ui) (BSD-2-Clause) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Official sfizz SFZ sample-instrument plugin frontend
 
 ## Download (Linux & macOS CLAP)
 
